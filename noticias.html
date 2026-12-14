@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Aroma Andino | Noticias</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="estilos.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="noticias.html" aria-current="page">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section class="text-center mb-4">
+      <h1 class="titulo-seccion">NOVEDADES Y ANUNCIOS DEL SISTEMA</h1>
+      <p class="text-secondary">Mantente informado sobre talleres, estado de envíos y comunicados del local.</p>
+    </section>
+
+    <div class="row g-4">
+      <section class="col-lg-7">
+        <h2 class="h5 fw-bold mb-3">Alertas Categorizadas (Tabs)</h2>
+        <ul class="nav nav-tabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link small text-dark active" data-bs-toggle="tab" data-bs-target="#pane-todas" type="button" role="tab" aria-controls="pane-todas" aria-selected="true"><i class="bi bi-list-ul"></i> Todas (3)</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link small text-success" data-bs-toggle="tab" data-bs-target="#pane-exito" type="button" role="tab" aria-controls="pane-exito" aria-selected="false"><i class="bi bi-check-circle-fill"></i> Éxito (1)</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link small text-danger" data-bs-toggle="tab" data-bs-target="#pane-critico" type="button" role="tab" aria-controls="pane-critico" aria-selected="false"><i class="bi bi-exclamation-triangle-fill"></i> Crítico (1)</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link small text-warning" data-bs-toggle="tab" data-bs-target="#pane-aviso" type="button" role="tab" aria-controls="pane-aviso" aria-selected="false"><i class="bi bi-exclamation-circle-fill"></i> Aviso (1)</button>
+          </li>
+        </ul>
+        <div class="tab-content bg-white border border-top-0 rounded-bottom p-3">
+          <div class="tab-pane fade show active" id="pane-todas" role="tabpanel">
+            <h3 class="h6 fw-bold mb-3">Registro Completo de Avisos</h3>
+            <div class="alert alert-success small" role="alert"><strong>[Éxito]</strong> Nueva remesa de café de especialidad Cusco lista en tienda física y pedidos online.</div>
+            <div class="alert alert-danger small" role="alert"><strong>[Crítico]</strong> Retraso temporal en la ruta de despachos a provincia por lluvias. Trabajamos en una solución.</div>
+            <div class="alert alert-warning small" role="alert"><strong>[Aviso]</strong> La plataforma de reservas estará en mantenimiento este fin de semana.</div>
+          </div>
+          <div class="tab-pane fade" id="pane-exito" role="tabpanel">
+            <h3 class="h6 fw-bold mb-3">Avisos de Éxito</h3>
+            <div class="alert alert-success small" role="alert"><strong>[Éxito]</strong> Nueva remesa de café de especialidad Cusco lista en tienda física y pedidos online.</div>
+          </div>
+          <div class="tab-pane fade" id="pane-critico" role="tabpanel">
+            <h3 class="h6 fw-bold mb-3">Avisos Críticos</h3>
+            <div class="alert alert-danger small" role="alert"><strong>[Crítico]</strong> Retraso temporal en la ruta de despachos a provincia por lluvias. Trabajamos en una solución.</div>
+          </div>
+          <div class="tab-pane fade" id="pane-aviso" role="tabpanel">
+            <h3 class="h6 fw-bold mb-3">Avisos Generales</h3>
+            <div class="alert alert-warning small" role="alert"><strong>[Aviso]</strong> La plataforma de reservas estará en mantenimiento este fin de semana.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="col-lg-5">
+        <h2 class="h5 fw-bold mb-3">Novedades Frecuentes (Acordeón)</h2>
+        <div class="accordion shadow-sm" id="novedades">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">¿Cuándo es el próximo taller de Barismo?</button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#novedades">
+              <div class="accordion-body small">El próximo evento presencial se llevará a cabo el <strong>18 de Diciembre</strong> en nuestro local principal. Revisa nuestro blog para detalles de inscripción.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button small fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Cómo reporto un problema con mi pedido?</button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#novedades">
+              <div class="accordion-body small">Escríbenos desde la página de <a href="contactos.html">Contacto</a> o llámanos al (01) 468-9213.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button small fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Hay nuevas ofertas de fin de año?</button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#novedades">
+              <div class="accordion-body small">Publicaremos las promociones de fin de año en esta sección de noticias.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-oscuro py-3 text-center">
+    <small>Café Aroma Andino — Pasión por el buen café.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

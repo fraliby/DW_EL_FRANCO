@@ -1,0 +1,112 @@
+
+:root {
+  --color-oscuro: #212529;
+  --color-texto: #343a40;
+  --color-fondo-img: #e9ecef;
+}
+body {
+  color: var(--color-texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.titulo-seccion {
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  font-size: 1.6rem;
+}
+.navbar .nav-link {
+  font-size: 0.9rem;
+}
+html {
+  scroll-behavior: smooth;
+}
+#favoritos {
+  scroll-margin-top: 80px;
+}
+@media (min-width: 992px) {
+  .navbar .dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+img[src=""] {
+  background-color: var(--color-fondo-img);
+  display: block;
+}
+.hero-img {
+  width: 100%;
+  aspect-ratio: 5 / 2;
+  object-position: center 30%;
+  object-fit: cover;
+  display: block;
+}
+.card-img-cafe {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.img-historia {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.avatar {
+  width: clamp(90px, 30%, 130px);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #0d6efd;
+  margin-left: auto;
+  margin-right: auto;
+}
+.img-local {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.card {
+  border-radius: 0.5rem;
+}
+.footer-oscuro {
+  background-color: var(--color-oscuro);
+  color: #fff;
+}
+@media (max-width: 576px) {
+  .hero-img {
+    aspect-ratio: 16 / 9;
+  }
+  .titulo-seccion {
+    font-size: 1.3rem;
+  }
+}
+
+/* Tienda */
+.card-img-producto {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+/* Blog: tarjetas horizontales */
+.img-blog {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+@media (max-width: 767.98px) {
+  .img-blog {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Nosotros: menú lateral */
+#historia,
+#pilares,
+#equipo {
+  scroll-margin-top: 1rem;
+}
+@media (min-width: 992px) {
+  .menu-lateral {
+    position: sticky;
+    top: 1rem;
+  }
+}

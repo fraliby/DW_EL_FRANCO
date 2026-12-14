@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Aroma Andino | Tienda</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="estilos.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="tienda.html" aria-current="page">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactos.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <section class="text-center mb-4">
+      <h1 class="titulo-seccion">NUESTROS PRODUCTOS</h1>
+      <p class="text-secondary">Explora nuestra selección de cafés de especialidad y accesorios de preparación.</p>
+      <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="popover" data-bs-trigger="focus" data-bs-placement="bottom"
+        data-bs-title="Envíos" data-bs-content="Hacemos envíos en Lima y a provincias. Consulta el costo y el plazo en la página de Contacto.">
+        <i class="bi bi-truck"></i> Información de Envío
+      </button>
+    </section>
+
+    <ul class="nav nav-tabs mb-3" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active fw-semibold" data-bs-toggle="tab" data-bs-target="#tab-grano" type="button" role="tab" aria-controls="tab-grano" aria-selected="true"><i class="bi bi-cup-hot"></i> Café en Grano</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link fw-semibold" data-bs-toggle="tab" data-bs-target="#tab-accesorios" type="button" role="tab" aria-controls="tab-accesorios" aria-selected="false"><i class="bi bi-stars text-warning"></i> Métodos y Accesorios</button>
+      </li>
+    </ul>
+
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="tab-grano" role="tabpanel">
+        <h2 class="h5 fw-bold mb-3">Categoría Café de Origen</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/cafe-cusco.jpg" class="card-img-top img-fluid card-img-producto" alt="Café Cusco Quillabamba 250g">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Café Cusco Quillabamba 250g</h3>
+                <p class="small text-secondary">Notas catadas a chocolate oscuro, frutos secos y acidez brillante.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 32.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Origen: Quillabamba, Cusco" aria-label="Origen: Quillabamba, Cusco">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#ficha1">Ficha</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/cafe-cajamarca.jpg" class="card-img-top img-fluid card-img-producto" alt="Café Cajamarca Jaén 250g">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Café Cajamarca Jaén 250g</h3>
+                <p class="small text-secondary">Aroma floral intenso, notas dulces a miel de panela y mandarina.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 35.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Origen: Jaén, Cajamarca" aria-label="Origen: Jaén, Cajamarca">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#ficha2">Ficha</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/cafe-villarica.jpg" class="card-img-top img-fluid card-img-producto" alt="Café Villa Rica Reserva 250g">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Café Villa Rica Reserva 250g</h3>
+                <p class="small text-secondary">Cuerpo denso, balance perfecto con matices a vainilla y frutos rojos.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 38.00</span>
+                  <div class="d-flex gap-1">
+                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-title="Origen: Villa Rica, Pasco" aria-label="Origen: Villa Rica, Pasco">
+                      <i class="bi bi-info-circle"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#ficha3">Ficha</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-accesorios" role="tabpanel">
+        <h2 class="h5 fw-bold mb-3">Categoría Equipamiento Barista</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/equipo-prensa.jpg" class="card-img-top img-fluid card-img-producto" alt="Prensa Francesa Stainless 600ml">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Prensa Francesa Stainless 600ml</h3>
+                <p class="small text-secondary">Vidrio borosilicato resistente al calor y filtro metálico de alta precisión.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 65.00</span>
+                  <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#ficha4">Ver Especificaciones</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/equipo-dripper.jpg" class="card-img-top img-fluid card-img-producto" alt="Dripper V60 Transparente">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Dripper V60 Transparente</h3>
+                <p class="small text-secondary">Diseño cónico para una extracción uniforme de aromas solubles.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 48.00</span>
+                  <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#ficha5">Ver Especificaciones</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <img src="img/equipo-molino.jpg" class="card-img-top img-fluid card-img-producto" alt="Molino Manual c/ Muelas Cerámicas">
+              <div class="card-body d-flex flex-column text-center">
+                <h3 class="h6 fw-bold">Molino Manual c/ Muelas Cerámicas</h3>
+                <p class="small text-secondary">Ajuste de molienda regulable desde fino para espresso hasta grueso para French Press.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-auto">
+                  <span class="fw-bold text-success">S/ 85.00</span>
+                  <button type="button" class="btn btn-success btn-sm" data-bs-toggle="modal" data-bs-target="#ficha6">Ver Especificaciones</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Café Cusco Quillabamba 250g -->
+    <div class="modal fade" id="ficha1" tabindex="-1" aria-labelledby="titulo1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo1">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Café Cusco Quillabamba 250g — S/ 32.00</h3>
+            <p class="mb-0">Altura: 1,750 msnm | Perfil: Cacao amargo, avellana y cítrico suave.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Café Cajamarca Jaén 250g -->
+    <div class="modal fade" id="ficha2" tabindex="-1" aria-labelledby="titulo2" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo2">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Café Cajamarca Jaén 250g — S/ 35.00</h3>
+            <p class="mb-0">Altura: 1,800 msnm | Perfil: Floral, miel de panela y mandarina.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Café Villa Rica Reserva 250g -->
+    <div class="modal fade" id="ficha3" tabindex="-1" aria-labelledby="titulo3" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo3">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Café Villa Rica Reserva 250g — S/ 38.00</h3>
+            <p class="mb-0">Altura: 1,600 msnm | Perfil: Vainilla, frutos rojos y cuerpo denso.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Prensa Francesa Stainless 600ml -->
+    <div class="modal fade" id="ficha4" tabindex="-1" aria-labelledby="titulo4" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo4">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Prensa Francesa Stainless 600ml — S/ 65.00</h3>
+            <p class="mb-0">Capacidad: 600 ml | Material: Vidrio borosilicato y acero inoxidable.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Dripper V60 Transparente -->
+    <div class="modal fade" id="ficha5" tabindex="-1" aria-labelledby="titulo5" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo5">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Dripper V60 Transparente — S/ 48.00</h3>
+            <p class="mb-0">Forma: Cónica | Uso: Café filtrado con filtro de papel.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL: Molino Manual c/ Muelas Cerámicas -->
+    <div class="modal fade" id="ficha6" tabindex="-1" aria-labelledby="titulo6" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h5 fw-bold" id="titulo6">Detalle del Producto</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <h3 class="h6 fw-bold text-primary mb-3">Molino Manual c/ Muelas Cerámicas — S/ 85.00</h3>
+            <p class="mb-0">Muelas: Cerámicas | Molienda: Regulable de fina a gruesa.</p>
+          </div>
+          <div class="modal-footer">
+            <a href="contactos.html" class="btn btn-success">Solicitar pedido</a>
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-oscuro py-3 text-center">
+    <small>Café Aroma Andino — Pasión por el buen café.</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Tooltips y popovers
+    document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+  </script>
+</body>
+</html>
